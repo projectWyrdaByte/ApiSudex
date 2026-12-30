@@ -1,86 +1,176 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import emailjs from "emailjs-com";
 import useLanguage from "../../public/LanguageContext";
 import { getTranslatedContent } from "./TranslateRoToRu";
+import { PHONE_DISPLAY, PHONE_HREF } from "../../lib/contact";
+
+const SERVICE_ID = "service_uqjphyf";
+const TEMPLATE_ID = "template_zud8aun";
+const PUBLIC_KEY = "I3DnisvYrfkPlxjpy";
+
+type Field = "name" | "email" | "message";
+type Status = "idle" | "sending" | "sent" | "failed";
+
+const FIELDS: Field[] = ["name", "email", "message"];
+const EMPTY = { name: "", email: "", message: "" };
+
+const isValid = (field: Field, value: string) =>
+  field === "email"
+    ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim())
+    : value.trim() !== "";
 
 const EmailForm = () => {
-  const [sendername, setSenderName] = useState("");
-  const [to, setTo] = useState("");
-  const [message, setMessage] = useState("");
-
-  useEffect(() => {
-    emailjs.init("I3DnisvYrfkPlxjpy");
-  }, []);
-
-  const sendMail = () => {
-    const params = {
-      sendername,
-      to,
-      message,
-    };
-
-    const serviceID = "service_uqjphyf"; // Email Service ID
-    const templateID = "template_zud8aun"; // Email Template ID
-
-    emailjs
-      .send(serviceID, templateID, params)
-      .then((res) => {
-        alert("Email sent successfully!!");
-      })
-      .catch((error) => {
-        console.error("Email sending error:", error);
-      });
-  };
-
   const { language } = useLanguage();
   const content = getTranslatedContent(language);
+  const [values, setValues] = useState(EMPTY);
+  const [invalid, setInvalid] = useState<Field[]>([]);
+  const [attempts, setAttempts] = useState(0);
+  const [status, setStatus] = useState<Status>("idle");
+  const summaryRef = useRef<HTMLDivElement>(null);
+
+  // Move focus to the summary after each failed submit, not on every edit.
+  useEffect(() => {
+    if (attempts > 0) summaryRef.current?.focus();
+  }, [attempts]);
+
+  const labels = {
+    name: content.Nume,
+    email: content.Email,
+    message: content.Mesaj,
+  };
+  const errors = {
+    name: content.Err_name,
+    email: content.Err_email,
+    message: content.Err_message,
+  };
+
+  const change = (field: Field, value: string) => {
+    setValues((current) => ({ ...current, [field]: value }));
+    if (isValid(field, value)) {
+      setInvalid((current) => current.filter((item) => item !== field));
+    }
+    if (status !== "sending") setStatus("idle");
+  };
+
+  const submit = async (event: React.FormEvent) => {
+    event.preventDefault();
+    if (status === "sending") return;
+
+    const failed = FIELDS.filter((field) => !isValid(field, values[field]));
+    setInvalid(failed);
+    if (failed.length > 0) {
+      setStatus("idle");
+      setAttempts((count) => count + 1);
+      return;
+    }
+
+    setStatus("sending");
+    try {
+      await emailjs.send(
+        SERVICE_ID,
+        TEMPLATE_ID,
+        {
+          sendername: values.name.trim(),
+          to: values.email.trim(),
+          message: values.message.trim(),
+        },
+        PUBLIC_KEY
+      );
+      setValues(EMPTY);
+      setStatus("sent");
+    } catch (error) {
+      console.error("Email sending error:", error);
+      setStatus("failed");
+    }
+  };
+
+  const fieldProps = (field: Field) => ({
+    id: field,
+    name: field,
+    value: values[field],
+    required: true,
+    disabled: status === "sending",
+    "aria-invalid": invalid.includes(field),
+    "aria-describedby": invalid.includes(field) ? `${field}-error` : undefined,
+    onChange: (
+      event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    ) => change(field, event.target.value),
+    className: `w-full rounded-lg border-2 bg-white px-4 py-3 text-base disabled:opacity-60 ${
+      invalid.includes(field) ? "border-red-700" : "border-[#77798a]"
+    }`,
+  });
 
   return (
-    <>
-      <div className="lg:px-12 px-6 flex-row w-full lg:mt-0 mt-8">
-        <p className="mb-2">{content.Nume}</p>
-        <input
-          type="text"
-          id="name"
-          name="name"
-          placeholder={content.Placeholder_nume}
-          required
-          className="py-2 px-6 border-solid border-2 border-black rounded-md w-full"
-          value={sendername}
-          onChange={(e) => setSenderName(e.target.value)}
-        />
-        <p className="mb-2 mt-6">{content.Email}</p>
-        <input
-          type="email"
-          id="email"
-          name="email"
-          placeholder={content.Placeholder_email}
-          required
-          className="py-2 px-6 border-solid border-2 border-black rounded-md w-full"
-          value={to}
-          onChange={(e) => setTo(e.target.value)}
-        />
-        <p className="mb-2 mt-6">{content.Mesaj}</p>
-        <textarea
-          id="message"
-          name="message"
-          placeholder={content.Placeholder_mesaj}
-          required
-          className="py-2 px-6 border-solid border-2 border-black rounded-md w-full h-[15vh]"
-          value={message}
-          onChange={(e) => setMessage(e.target.value)}
-        />
-        <div>
-          <button
-            type="submit"
-            className="py-2 px-6 border-solid border-2 border-black rounded-md w-full mt-4 bg-gradient-to-br from-orange-500 to-yellow-500 transition-shadow-transform duration-150 ease-linear hover:shadow-lg hover:bg-gradient-to-br hover:from-orange-600 hover:to-yellow-500"
-            onClick={sendMail}
-          >
-            {content.Btn_contact}
-          </button>
+    <form onSubmit={submit} noValidate className="card p-5 sm:p-8">
+      {invalid.length > 0 && (
+        <div
+          ref={summaryRef}
+          tabIndex={-1}
+          role="alert"
+          className="mb-6 rounded-lg border-2 border-red-700 bg-red-50 p-4"
+        >
+          <p className="font-bold">{content.Err_summary}</p>
+          <ul className="mt-1 list-disc pl-5">
+            {invalid.map((field) => (
+              <li key={field}>
+                <a href={`#${field}`} className="underline">
+                  {errors[field]}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
+      )}
+
+      {FIELDS.map((field) => (
+        <div key={field} className="mb-5">
+          <label htmlFor={field} className="mb-1 block font-bold">
+            {labels[field]} <span aria-hidden="true">*</span>
+          </label>
+          {field === "message" ? (
+            <textarea {...fieldProps(field)} rows={5} />
+          ) : (
+            <input
+              {...fieldProps(field)}
+              type={field === "email" ? "email" : "text"}
+              autoComplete={field}
+            />
+          )}
+          {invalid.includes(field) && (
+            <p
+              id={`${field}-error`}
+              className="mt-1 text-sm font-semibold text-red-700"
+            >
+              {errors[field]}
+            </p>
+          )}
+        </div>
+      ))}
+
+      <button
+        type="submit"
+        disabled={status === "sending"}
+        className="btn-primary w-full disabled:cursor-wait disabled:opacity-60"
+      >
+        {status === "sending" ? content.Sending : content.Btn_contact}
+      </button>
+
+      <div role="status" className="font-semibold">
+        {status === "sent" && (
+          <p className="mt-4 rounded-lg bg-green-50 p-4 text-green-900">
+            {content.Sent}
+          </p>
+        )}
+        {status === "failed" && (
+          <p className="mt-4 rounded-lg bg-red-50 p-4 text-red-800">
+            {content.Send_fail}{" "}
+            <a href={PHONE_HREF} className="whitespace-nowrap underline">
+              {PHONE_DISPLAY}
+            </a>
+          </p>
+        )}
       </div>
-    </>
+    </form>
   );
 };
 

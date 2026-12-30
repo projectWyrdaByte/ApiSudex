@@ -1,151 +1,131 @@
-"use client";
 import Link from "next/link";
 import Image from "next/image";
-  import React, { useState } from "react";
-  import { AiOutlineMenu, AiOutlineClose } from "react-icons/ai";
-  import { useRouter } from "next/router";
+import React, { useEffect, useRef, useState } from "react";
+import { AiOutlineMenu, AiOutlineClose } from "react-icons/ai";
+import { useRouter } from "next/router";
 import useLanguage from "../../public/LanguageContext";
-import { getTranslatedContent } from "./TranslateRoToRu";
-import TranslationRoToRu from "./TranslateRoToRu";
+import TranslationRoToRu, { getTranslatedContent } from "./TranslateRoToRu";
 
 const Navbar = () => {
-  const [nav, setNav] = useState(false);
+  const [open, setOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
   const router = useRouter();
-
-  const handleNav = () => {
-    setNav(!nav);
-  };
-
-  const { language, setLanguage } = useLanguage();
-
-  const handleLanguageChange = (newLanguage: React.SetStateAction<string>) => {
-    setLanguage(newLanguage);
-  };
-
+  const { language } = useLanguage();
   const content = getTranslatedContent(language);
 
+  const links = [
+    { href: "/", label: content.Nav1, active: router.pathname === "/" },
+    {
+      href: "/shop",
+      label: content.Nav2,
+      active: ["/shop", "/product"].includes(router.pathname),
+    },
+    {
+      href: "/about",
+      label: content.Nav3,
+      active: router.pathname === "/about",
+    },
+    {
+      href: "/contacte",
+      label: content.Nav4,
+      active: router.pathname === "/contacte",
+    },
+  ];
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggleRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [open]);
+
+  const linkClass = (active: boolean) =>
+    `flex min-h-[48px] items-center border-b-4 px-1 text-lg transition-colors ${
+      active
+        ? "border-honey font-bold"
+        : "border-transparent font-semibold hover:border-honey-line"
+    }`;
+
   return (
-    <div className="left-0 top-0 w-full z-10 mt-5">
-      <div className="max-w-[1240px] m-auto sm:mt-4  sm:w-full flex justify-between items-center sm:p-0 p-5 text-dark_purple font-semibold text-lg font-nunito ">
-        <Link href="/" className="flex items-center justify-center sm:p-4">
-          <Image src="/logo.png" alt="ApiSudex" width={70} height={70} />
+    <header className="relative z-20 border-b border-honey-line bg-white">
+      <a
+        href="#content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-30 focus:rounded-lg focus:bg-white focus:px-4 focus:py-3 focus:font-bold"
+      >
+        {content.Skip}
+      </a>
+      <div className="page flex items-center justify-between py-2">
+        <Link href="/" className="shrink-0 rounded-lg">
+          <Image
+            src="/logo.png"
+            alt="ApiSudex"
+            width={70}
+            height={65}
+            priority
+          />
         </Link>
 
-        <ul className="hidden sm:flex">
-          <li className="p-4">
-            <div
-              className={
-                router.pathname === "/"
-                  ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                  : ""
-              }
+        <nav className="hidden items-center gap-7 md:flex">
+          {links.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={link.active ? "page" : undefined}
+              className={linkClass(link.active)}
             >
-              <Link href="/">{content.Nav1}</Link>
-            </div>
-          </li>
-          <li className="p-4">
-            <div
-              className={
-                router.pathname === "/shop"
-                  ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                  : ""
-              }
-            >
-              <Link href="/shop">{content.Nav2}</Link>
-            </div>
-          </li>
-          <li className="p-4">
-            <div
-              className={
-                router.pathname === "/about"
-                  ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                  : ""
-              }
-            >
-              <Link href="/about">{content.Nav3}</Link>
-            </div>
-          </li>
-          <li className="p-4 mr-3">
-            <div
-              className={
-                router.pathname === "/contacte"
-                  ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                  : ""
-              }
-            >
-              <Link href="/contacte">{content.Nav4}</Link>
-            </div>
-          </li>
-          <li className=" mr-3">
-            <TranslationRoToRu />
-          </li>
-        </ul>
+              {link.label}
+            </Link>
+          ))}
+          <TranslationRoToRu />
+        </nav>
 
-        {/* Mobile Button */}
-        <div onClick={handleNav} className="block sm:hidden z-20">
-          {nav ? <AiOutlineClose size={20} /> : <AiOutlineMenu size={20} />}
-        </div>
-        {/* Mobile Menu */}
-        <div
-          className={
-            nav
-              ? "sm:hidden absolute top-0 left-0 right-0 bottom-0 flex justify-center items-center w-full h-screen bg-white z-10 text-center ease-in duration-300"
-              : "sm:hidden absolute top-0 left-[-100%] right-0 bottom-0 flex justify-center items-center w-full h-screen bg-white z-10 text-center ease-in duration-300"
-          }
-          onClick={() => setNav(false)}
-        >
-          <ul>
-            <li className="p-4 text-3xl">
-              <div
-                className={
-                  router.pathname === "/"
-                    ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                    : ""
-                }
-              >
-                <Link href="/">{content.Nav1}</Link>
-              </div>
-            </li>
-            <li className="p-4 text-3xl">
-              <div
-                className={
-                  router.pathname === "/shop"
-                    ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                    : ""
-                }
-              >
-                <Link href="/shop">{content.Nav2}</Link>
-              </div>
-            </li>
-            <li className="p-4 text-3xl">
-              <div
-                className={
-                  router.pathname === "/about"
-                    ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                    : ""
-                }
-              >
-                <Link href="/about">{content.Nav3}</Link>
-              </div>
-            </li>
-            <li className="p-4 text-3xl">
-              <div
-                className={
-                  router.pathname === "/contacte"
-                    ? "bg-gradient-to-br from-yellow-400 via-orange-400 to-yellow-400 px-2 rounded-md"
-                    : ""
-                }
-              >
-                <Link href="/contacte">{content.Nav4}</Link>
-              </div>
-            </li>
-            <li className="ml-14">
-              <TranslationRoToRu />
-            </li>
-          </ul>
+        <div className="flex items-center gap-2 md:hidden">
+          <TranslationRoToRu />
+          <button
+            ref={toggleRef}
+            type="button"
+            onClick={() => setOpen(!open)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? content.Menu_close : content.Menu_open}
+            className="flex h-12 w-12 items-center justify-center rounded-lg"
+          >
+            {open ? (
+              <AiOutlineClose size={26} aria-hidden="true" />
+            ) : (
+              <AiOutlineMenu size={26} aria-hidden="true" />
+            )}
+          </button>
         </div>
       </div>
-    </div>
+
+      {open && (
+        <nav
+          id="mobile-menu"
+          className="absolute inset-x-0 top-full border-b border-honey-line bg-white shadow-lg md:hidden"
+        >
+          <ul className="page py-3">
+            {links.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  aria-current={link.active ? "page" : undefined}
+                  onClick={() => setOpen(false)}
+                  className={linkClass(link.active)}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+    </header>
   );
 };
 

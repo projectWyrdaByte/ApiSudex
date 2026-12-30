@@ -23,7 +23,7 @@
           "descriere": "Inel Chinga pentru stup cu 10 rame",
           "button1": {
             "image": "/images/stup_10_rame_inel_chinga_pr.png",
-            "image1": "/images/stup_10_rame_inel_capac_inferior_5.png",
+            "image1": "/images/stup_10_rame_Inel_capac_inferior_5.png",
             "name": "Chinga",
             "pret1": "150 Lei",
             "descriere": "Inel Chinga pentru stup cu 10 rame"
@@ -75,66 +75,66 @@
         "name": "Вертикальные ульи на 10 рамок",
         "btn1": {
           "image": "/images/stup_10_rame_capac_10_rame_pr.png",
-          "name": "Крышка 10 рамок",
-          "opt1": "Цинк, с теплоизоляцией",
+          "name": "Крышка на 10 рамок",
+          "opt1": "Цинк, с утеплением",
           "opt2": "Термоалюминий",
           "opt3": "Алюминий",
-          "pret1": "290 Лей",
-          "pret2": "190 Лей",
-          "pret3": "150 Лей",
-          "descriere": "Крышка улья с 10 рамками, доступна из: термоизолированного цинка, термоалюминий и обычный алюминий"
+          "pret1": "290 лей",
+          "pret2": "190 лей",
+          "pret3": "150 лей",
+          "descriere": "Крышка для улья на 10 рамок. Варианты: утеплённая оцинкованная, термоалюминиевая и алюминиевая."
         },
         "btn2": {
           "name": "Кольцо",
-          "descriere": "Кольцо Наращивание на 10 рамок",
+          "descriere": "Кольцо-наращивание для улья на 10 рамок",
           "button1": {
             "image": "/images/stup_10_rame_inel_chinga_pr.png",
-            "image1": "/images/stup_10_rame_inel_capac_inferior_5.png",
-            "name": "Кольцо Наращивание",
-            "pret1": "150 Лей",
-            "descriere": "Кольцо Наращивание на 10 рамок"
+            "image1": "/images/stup_10_rame_Inel_capac_inferior_5.png",
+            "name": "Кольцо-наращивание",
+            "pret1": "150 лей",
+            "descriere": "Кольцо-наращивание для улья на 10 рамок"
           },
           "button2": {
             "name": "Подкрышник (кольцо)",
-            "pret1": "100 Лей",
-            "descriere": "Кольцо на 10 рамок"
+            "pret1": "100 лей",
+            "descriere": "Подкрышник (кольцо) для улья на 10 рамок"
           }
         },
         "btn3": {
-          "name": "Корпус 10 рам",
-          "descriere": "Корпус улья на 10 рамок, высотой 145мм",
+          "name": "Корпус на 10 рамок",
+          "descriere": "Корпус улья на 10 рамок, высота 145 мм",
           "button1": {
             "image": "/images/stup_10_rame_corp145_1.png",
             "image1": "/images/stup_10_rame_corp145_2.png",
-            "name": "145мм",
-            "pret1": "264 Лей",
-            "reducere": "240 Лей",
-            "descriere": "Корпус улья на 10 рамок, высотой 145мм"
+            "name": "145 мм",
+            "pret1": "264 лей",
+            "reducere": "240 лей",
+            "descriere": "Корпус улья на 10 рамок, высота 145 мм"
           },
           "button2": {
-            "name": "230мм",
-            "pret1": "374 Лей",
-            "reducere": "340 Лей",
-            "descriere": "Корпус улья на 10 рамок высотой 230мм"
+            "name": "230 мм",
+            "pret1": "374 лей",
+            "reducere": "340 лей",
+            "descriere": "Корпус улья на 10 рамок, высота 230 мм"
           },
           "button3": {
-            "name": "300мм",
-            "pret1": "484 Лей",
-            "reducere": "440 Лей",
-            "descriere": "Корпус улья на 12 рамок, высотой 300мм"
+            "name": "300 мм",
+            "pret1": "484 лей",
+            "reducere": "440 лей",
+            "descriere": "Корпус улья на 10 рамок, высота 300 мм"
           }
         },
         "btn4": {
           "image": "/images/stup_10_rame_fund_lemn_pr.png",
           "image1": "/images/stup_10_rame_fund_lemn_2.png",
-          "name": "Нижние 10 рамок",
-          "opt1": "Сетка нержавеющей стали",
-          "opt2": "Цинковая сетка",
-          "opt3": "Всего древесины",
-          "pret1": "290 Лей",
-          "pret2": "290 Лей",
-          "pret3": "180 Лей",
-          "descriere": "Днo на 10 рамок "
+          "name": "Дно на 10 рамок",
+          "opt1": "Сетка из нержавеющей стали",
+          "opt2": "Оцинкованная сетка",
+          "opt3": "Полностью из дерева",
+          "pret1": "290 лей",
+          "pret2": "290 лей",
+          "pret3": "180 лей",
+          "descriere": "Дно для улья на 10 рамок. Варианты: сетка из нержавеющей стали, оцинкованная сетка или полностью из дерева."
         }
       }
     }
@@ -211,61 +211,61 @@
         "btn1": {
           "image": "/images/stup_12_rame_capac_pr.png",
           "image1": "/images/stup_12_rame_capac_1.png",
-          "name": "Kрышка на 12 рамок",
-          "opt1": "Цинк, с теплоизоляцией",
+          "name": "Крышка на 12 рамок",
+          "opt1": "Цинк, с утеплением",
           "opt2": "Термоалюминий",
           "opt3": "Алюминий",
-          "pret1": "320 Лей",
-          "pret2": "210 Лей",
-          "pret3": "165 Лей",
-          "descriere": "Крышка улья с 12 рамками, доступна из: термоизолированного цинка, термоалюминий и обычный алюминий"
+          "pret1": "320 лей",
+          "pret2": "210 лей",
+          "pret3": "165 лей",
+          "descriere": "Крышка для улья на 12 рамок. Варианты: утеплённая оцинкованная, термоалюминиевая и алюминиевая."
         },
         "btn2": {
           "image": "/images/stup_10_rame_inel_chinga_pr.png",
           "image1": "/images/stup_10_rame_Inel_capac_inferior_5.png",
-          "name": "Кольцо 12 Рамок",
-          "pret1": "110 Лей",
-          "descriere": "Кольцо на 12 рамок"
+          "name": "Кольцо на 12 рамок",
+          "pret1": "110 лей",
+          "descriere": "Кольцо для улья на 12 рамок"
         },
         "btn3": {
-          "name": "Корпус 12 рам",
-          "descriere": "Корпус улья на 12 рамок, высотой 145мм",
+          "name": "Корпус на 12 рамок",
+          "descriere": "Корпус улья на 12 рамок, высота 145 мм",
           "button1": {
             "image": "/images/stup_12_rame_corp_145_pr.png",
             "image1": "/images/stup_12_rame_corp_145_2.png",
-            "name": "145мм",
-            "pret1": "291.5 Лей",
-            "reducere": "265 Лей",
-            "descriere": "Корпус улья на 12 рамок, высотой 145мм"
+            "name": "145 мм",
+            "pret1": "291.5 лей",
+            "reducere": "265 лей",
+            "descriere": "Корпус улья на 12 рамок, высота 145 мм"
           },
           "button2": {
             "image": "/images/stup_12_rame_corp_230_pr.png",
             "image1": "/images/stup_12_rame_corp_230_1.png",
-            "name": "230мм",
-            "pret1": "412.5 Лей",
-            "reducere": "375 Лей",
-            "descriere": "Корпус улья на 12 рамок, высотой 230мм."
+            "name": "230 мм",
+            "pret1": "412.5 лей",
+            "reducere": "375 лей",
+            "descriere": "Корпус улья на 12 рамок, высота 230 мм"
           },
           "button3": {
             "image": "/images/stup_12_rame_corp_300_pr.png",
             "image1": "/images/stup_12_rame_corp_300_1.png",
-            "name": "300мм",
-            "pret1": "533.5 Лей",
-            "reducere": "485 Лей",
-            "descriere": "Корпус улья на 12 рамок, высотой 300мм"
+            "name": "300 мм",
+            "pret1": "533.5 лей",
+            "reducere": "485 лей",
+            "descriere": "Корпус улья на 12 рамок, высота 300 мм"
           }
         },
         "btn4": {
           "image": "/images/stup_12_rame_fund_plasa_pr.png",
           "image1": "/images/stup_12_rame_fund_plasa_2.png",
-          "name": "Дно 12 кадров",
-          "opt1": "Сетка нержавеющей стали",
-          "opt2": "Цинковая сетка",
-          "opt3": "Всего древесины",
-          "pret1": "320 Лей",
-          "pret2": "210 Лей",
-          "pret3": "200 Лей",
-          "descriere": "Дно на 12 рамок "
+          "name": "Дно на 12 рамок",
+          "opt1": "Сетка из нержавеющей стали",
+          "opt2": "Оцинкованная сетка",
+          "opt3": "Полностью из дерева",
+          "pret1": "320 лей",
+          "pret2": "210 лей",
+          "pret3": "200 лей",
+          "descriere": "Дно для улья на 12 рамок. Варианты: сетка из нержавеющей стали, оцинкованная сетка или полностью из дерева."
         }
       }
     }
@@ -283,10 +283,11 @@
       "ru": {
         "image": "/images/stup_orizontal.png",
         "name": "Лежак на 22 рамки",
-        "pret1": "1200 Лей",
+        "pret1": "1200 лей",
         "descriere": "Горизонтальный улей, рассчитанный на 22 рамки, обеспечивает достаточно места для развития пчелиной семьи"
       }
-    }
+    },
+    "image": "/images/stup_orizontal.png"
   },
   {
     "id": 4,
@@ -294,29 +295,26 @@
     "translations": {
       "ro": {
         "name": "Nucleu de 6 Rame",
+        "pret1": "650/750 Lei",
         "btn1": {
-          "pret1": "NaN",
           "image": "/images/nucleu_de_6_rame_capac_1.png",
           "image1": "/images/nucleu_de_6_rame_capac_inferior_pr.png",
           "name": "Capac 6 Rame",
           "descriere": "Capac pentru nucleu cu 6 rame"
         },
         "btn2": {
-          "pret1": "NaN",
           "name": "Corp 6 Rame",
           "descriere": "Corp pentru nucleu cu 6 rame, având înălțimea de 230mm",
           "image": "/images/nucleu_de_6_rame_corp_230_1.png",
           "image1": "/images/nucleu_de_6_rame_corp_230_pr.png"
         },
         "btn3": {
-          "pret1": "NaN",
           "image": "/images/nucleu_de_6_rame_fund_1.png",
           "image1": "/images/nucleu_de_6_rame_fund_pr.png",
           "name": "Fund 6 Rame",
           "descriere": "Fund pentru nucleu cu 6 rame"
         },
         "btn4": {
-          "pret1": "NaN",
           "name": "Inel Chinga",
           "descriere": "Inel Chinga pentru Nucleu cu 6 rame",
           "image": "/images/nucleu_inel_pr.png",
@@ -324,55 +322,54 @@
         }
       },
       "ru": {
-        "name": "Нуклеус из 6 Рамок",
+        "name": "Нуклеус на 6 рамок",
+        "pret1": "650/750 лей",
         "btn1": {
-          "pret1": "NaN",
           "image": "/images/nucleu_de_6_rame_capac_1.png",
           "image1": "/images/nucleu_de_6_rame_capac_inferior_pr.png",
-          "name": "Kрышка",
-          "descriere": "Kрышка для Нуклеуса из 6 рамок"
+          "name": "Крышка на 6 рамок",
+          "descriere": "Крышка для нуклеуса на 6 рамок"
         },
         "btn2": {
-          "pret1": "NaN",
-          "name": "Корпус из 6 Рамок",
-          "descriere": "Корпус для Нуклеуса из 6 рамок, высотой 230мм",
+          "name": "Корпус на 6 рамок",
+          "descriere": "Корпус для нуклеуса на 6 рамок, высота 230 мм",
           "image": "/images/nucleu_de_6_rame_corp_230_1.png",
           "image1": "/images/nucleu_de_6_rame_corp_230_pr.png"
         },
         "btn3": {
-          "pret1": "NaN",
           "image": "/images/nucleu_de_6_rame_fund_1.png",
           "image1": "/images/nucleu_de_6_rame_fund_pr.png",
-          "name": "Дно из 6 Рамок",
-          "descriere": "Дно для Нуклеуса из 6 рамок"
+          "name": "Дно на 6 рамок",
+          "descriere": "Дно для нуклеуса на 6 рамок"
         },
         "btn4": {
-          "pret1": "NaN",
-          "name": "Кольцо Наращивание",
-          "descriere": "Кольцо Наращивание для Нуклеуса из 6 рамок",
+          "name": "Кольцо-наращивание",
+          "descriere": "Кольцо-наращивание для нуклеуса на 6 рамок",
           "image": "/images/nucleu_inel_pr.png",
           "image1": "/images/nucleu_inel_1.png"
         }
       }
-    }
+    },
+    "image": "/images/nucleu.png"
   },
   {
     "id": 5,
     "categoryId": 2,
     "translations": {
       "ro": {
-        "image": "/images/caldare_32l.png",
+        "image": "/images/Caldare_32l.png",
         "name": "Căldare 32L",
         "pret1": "89 Lei",
         "descriere": "Căldare de 32 de litri"
       },
       "ru": {
-        "image": "/images/caldare_32l.png",
-        "name": "Ведро 32Л",
-        "pret1": "89 Лей",
-        "descriere": "Ведро 32 литра"
+        "image": "/images/Caldare_32l.png",
+        "name": "Ведро 32 л",
+        "pret1": "89 лей",
+        "descriere": "Ведро объёмом 32 литра"
       }
-    }
+    },
+    "image": "/images/Caldare_32l.png"
   },
   {
     "id": 6,
@@ -386,11 +383,12 @@
       },
       "ru": {
         "image": "/images/Sirop_Invertit-Dulcofruct.png",
-        "name": "Инвертированный сироп Дулко-фрукт",
-        "pret1": "23 Лей/КГ",
-        "descriere": "Инвертный сироп для медоносных пчел. 23 лея за кг с 1 куба"
+        "name": "Инвертированный сироп Dulcofruct",
+        "pret1": "23 лея/кг",
+        "descriere": "Инвертированный сироп для медоносных пчёл. 23 лея за кг при заказе от 1 куба."
       }
-    }
+    },
+    "image": "/images/Sirop_Invertit-Dulcofruct.png"
   },
   {
     "id": 7,
@@ -404,11 +402,12 @@
       },
       "ru": {
         "image": "/images/fagure.png",
-        "name": "Натуральные соты",
-        "pret1": "200 Лей",
-        "descriere": "Соты для рамок"
+        "name": "Натуральная вощина",
+        "pret1": "200 лей",
+        "descriere": "Вощина для рамок"
       }
-    }
+    },
+    "image": "/images/fagure.png"
   },
   {
     "id": 8,
@@ -446,37 +445,38 @@
         }
       },
       "ru": {
-        "name": "Рама 300мм",
+        "name": "Рамка 300 мм",
         "btn1": {
           "image": "/images/rama_300_pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Собран из липы",
-          "pret1": "17 Лей",
-          "descriere": "Рамы из липы в сборе, высота: 300мм"
+          "name": "В сборе, липа",
+          "pret1": "17 лей",
+          "descriere": "Рамка из липы в сборе, высота 300 мм"
         },
         "btn2": {
           "image": "/images/rama_300_pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Собран из сосны",
-          "pret1": "16 Лей",
-          "descriere": "Собранныйе рамы из соснового дерева, высота: 300 мм"
+          "name": "В сборе, сосна",
+          "pret1": "16 лей",
+          "descriere": "Рамка из сосны в сборе, высота 300 мм"
         },
         "btn3": {
           "image": "/images/rama_300_pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Разобранный из липы",
-          "pret1": "10 Лей",
-          "descriere": "Липовыйая рама в разобранном виде, высота: 300мм"
+          "name": "В разборе, липа",
+          "pret1": "10 лей",
+          "descriere": "Рамка из липы в разборе, высота 300 мм"
         },
         "btn4": {
           "image": "/images/rama_300_pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Разобранный из сосны",
-          "pret1": "8.5 Лей",
-          "descriere": "Рама из соснового дерева в разобранном виде, высота: 300 мм"
+          "name": "В разборе, сосна",
+          "pret1": "8.5 лей",
+          "descriere": "Рамка из сосны в разборе, высота 300 мм"
         }
       }
-    }
+    },
+    "image": "/images/rama_300_pr.png"
   },
   {
     "id": 9,
@@ -514,37 +514,38 @@
         }
       },
       "ru": {
-        "name": "Рама 230мм",
+        "name": "Рамка 230 мм",
         "btn1": {
           "image": "/images/rama_230pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Собран из липы",
-          "pret1": "16 Лей",
-          "descriere": "Рамы из липы в сборе, высота: 230мм"
+          "name": "В сборе, липа",
+          "pret1": "16 лей",
+          "descriere": "Рамка из липы в сборе, высота 230 мм"
         },
         "btn2": {
           "image": "/images/rama_230pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Собран из сосны",
-          "pret1": "15 Лей",
-          "descriere": "Собранныйе рамы из соснового дерева, высота: 230 мм"
+          "name": "В сборе, сосна",
+          "pret1": "15 лей",
+          "descriere": "Рамка из сосны в сборе, высота 230 мм"
         },
         "btn3": {
           "image": "/images/rama_230pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Разобранный из липы",
-          "pret1": "9 Лей",
-          "descriere": "Липовая рама в разобранном виде, высота: 230мм"
+          "name": "В разборе, липа",
+          "pret1": "9 лей",
+          "descriere": "Рамка из липы в разборе, высота 230 мм"
         },
         "btn4": {
           "image": "/images/rama_230pr.png",
           "image1": "/images/rama_300_2.png",
-          "name": "Разобранный из сосны",
-          "pret1": "8 Лей",
-          "descriere": "Рама из соснового дерева в разобранном виде, высота: 230 мм"
+          "name": "В разборе, сосна",
+          "pret1": "8 лей",
+          "descriere": "Рамка из сосны в разборе, высота 230 мм"
         }
       }
-    }
+    },
+    "image": "/images/rama_300_pr.png"
   },
   {
     "id": 10,
@@ -582,36 +583,37 @@
         }
       },
       "ru": {
-        "name": "Рама 145мм",
+        "name": "Рамка 145 мм",
         "btn1": {
           "image": "/images/rama_145pr.png",
           "image1": "/images/rama_145_2.png",
-          "name": "Собран из липы",
-          "pret1": "11.5 Лей",
-          "descriere": "Рамы из липы в сборе, высота: 145мм"
+          "name": "В сборе, липа",
+          "pret1": "11.5 лей",
+          "descriere": "Рамка из липы в сборе, высота 145 мм"
         },
         "btn2": {
           "image": "/images/rama_145pr.png",
           "image1": "/images/rama_145_2.png",
-          "name": "Собран из сосны",
-          "pret1": "11 Лей",
-          "descriere": "Собранныйе рамы из соснового дерева, высота: 145 мм"
+          "name": "В сборе, сосна",
+          "pret1": "11 лей",
+          "descriere": "Рамка из сосны в сборе, высота 145 мм"
         },
         "btn3": {
           "image": "/images/rama_145pr.png",
           "image1": "/images/rama_145_2.png",
-          "name": "Разобранный из липы",
-          "pret1": "8 Лей",
-          "descriere": "Липовая рама в разобранном виде, высота: 145мм"
+          "name": "В разборе, липа",
+          "pret1": "8 лей",
+          "descriere": "Рамка из липы в разборе, высота 145 мм"
         },
         "btn4": {
           "image": "/images/rama_145pr.png",
           "image1": "/images/rama_145_2.png",
-          "name": "Разобранный из сосны",
-          "pret1": "7 Лей",
-          "descriere": "Рама из соснового дерева в разобранном виде, высота: 145 мм"
+          "name": "В разборе, сосна",
+          "pret1": "7 лей",
+          "descriere": "Рамка из сосны в разборе, высота 145 мм"
         }
       }
-    }
+    },
+    "image": "/images/rama_145pr.png"
   }
 ]

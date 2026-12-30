@@ -1,743 +1,148 @@
 {
-    "data": {
-        "ro": {
-            "Nav1": "Acasă",
-            "Nav2": "Shop",
-            "Nav3": "Despre Noi",
-            "Nav4": "Contacte",
-            "Title1": "Explorează",
-            "Title2": " Universul Apicol",
-            "Description1": "Bine ați venit la ApiSudex, locul unde pasiunea noastră",
-            "Description2": " pentru albine și natură se întâlnește cu inovația.",
-            "btn_prod": "Produse",
-            "Prod_pop1": "Produsele",
-            "Prod_pop2": " Noastre",
-            "Prod_pop3": " Populare",
-            "Social": "SOCIAL",
-            "Menu": "MENU",
-            "Contact": "Contact",
-            "Copyright": "© 2023 ApiSudex eCommerce Group, All Rights Reserved",
-            "Slide0": "Un producător de încredere",
-            "Slide1": "pentru inventar apicol",
-            "Slide2": "Descoperă acum",
-            "Slide3": "bonusurile și ofertele speciale!",
-            "Slide4": "Calitatea este fundamentul",
-            "Slide5": "pe care ne construim relațiile",
-            "Slide6": " de lungă durată cu clienții noștri",
-            "Categorii": "Categorii:",
-            "Desc_about1": "Ca Furnizor de Soluții pentru Apicultură, suntem dedicați creării de soluții personalizate pentru",
-            "Desc_about2": "creșterea și dezvoltarea afacerilor apicole prospere.",
-            "Desc_about3": "Experiența noastră solidă de 14 ani în apicultură ne motivează să vă prezentăm cu pasiune compania noastră, ApiSudex, specializată în producția de stupi. Ne concentrăm pe asigurarea calității materiilor prime și acordăm o atenție riguroasă fiecărui pas al procesului de prelucrare, reprezentând astfel fundamentul activității noastre. Pe parcursul acestor ani, am construit o echipă de profesioniști dedicați, care acordă o importanță deosebită atât calității materiilor prime, cât și procesului meticulos de prelucrare.",
-            "Desc_about4": "Fiecare client reprezintă o prioritate pentru noi. Ne străduim să răspundem cu precizie cerințelor individuale, transformându-le în soluții personalizate. Principiul fundamental care ne ghidează eforturile este 'FIECARE STUP ESTE SPECIAL, PENTRU CĂ FIECARE ALBINĂ ESTE SPECIALĂ', subliniind astfel importanța unică a fiecărui element din acest ecosistem.",
-            "Btn_about": "Contactați-ne",
-            "why": "De ce să ne alegeți",
-            "title_about1": "Experiență și Cunoștințe Profunde în Apicultură",
-            "data_about1": "Avem o echipă de experți cu o vastă experiență în apicultură. Suntem capabili să oferim sfaturi personalizate și soluții adaptate pentru a vă ajuta să atingeți succesul în apicultură.",
-            "title_about2": "Produse de Calitate Superioară",
-            "data_about2": "Suntem mândri să oferim produse de cea mai înaltă calitate. Fie că este vorba de stupi, echipamente de colectare a mierii sau alte accesorii, toate articolele noastre sunt fabricate cu atenție la detalii și din materiale durabile.",
-            "title_about3": "Varietatea și Inovarea Produselor",
-            "data_about3": "Înțelegem că apicultura poate varia în funcție de regiune și de nevoile individuale ale apicultorilor. De aceea, oferim o gamă largă de produse, de la stupi convenționali la tehnologii inovatoare pentru monitorizarea stupilor și colectarea mierii.",
-            "title_about4": "Relație de Încredere cu Clientul",
-            "data_about4": "Ne străduim să construim relații solide și de încredere cu clienții noștri. Asigurăm comunicare transparentă, răspuns rapid la întrebări și ne preocupăm de satisfacția dumneavoastră în fiecare etapă a colaborării noastre.",
-            "Nume": "Nume:",
-            "Placeholder_nume": "Scrie acum...",
-            "Email": "Email:",
-            "Placeholder_email": "Scrie adresa...",
-            "Mesaj": "Mesaj:",
-            "Placeholder_mesaj": "Scrie un mesaj...",
-            "Btn_contact": "Trimite",
-            "Descriere": "Descriere:",
-            "Total": "Total:",
-            "Comanda": "Comandă acum la",
-            "NoN": "Produsul nu a fost găsit",
-            "NonP": "Ne pare rău, produsul pe care îl căutați nu există.",
-            "Lei": "Lei"
-        },
-        "ru": {
-            "Nav1": "Главное",
-            "Nav2": "Магазин",
-            "Nav3": "О нас",
-            "Nav4": "Контакты",
-            "Title1": "Исследуйте",
-            "Title2": " Вселенную Пчел",
-            "Description1": "Добро пожаловать в ApiSudex, где наша страсть",
-            "Description2": " к пчелам и природе сочетается с инновациями.",
-            "btn_prod": "Продукты",
-            "Prod_pop1": "Наши",
-            "Prod_pop2": "Популярные",
-            "Prod_pop3": "Продукты",
-            "Social": "СОЦИАЛЬНОЕ",
-            "Menu": "МЕНЮ",
-            "Contact": "Контакт",
-            "Copyright": "© 2023 Группа электронной коммерции ApiSudex, все права защищены",
-            "Slide0": "Надежный производитель",
-            "Slide1": "для инвентаря пчел",
-            "Slide2": "Узнайте о бонусах",
-            "Slide3": "и специальных предложениях прямо сейчас!",
-            "Slide4": "Качество – это основа",
-            "Slide5": "на которой мы строим долгосрочные",
-            "Slide6": " отношения с нашими клиентами.",
-            "Categorii": "Категории:",
-            "Desc_about1": "Как поставщик решений для пчеловодства, мы стремимся создавать индивидуальные решения для",
-            "Desc_about2": "роста и развития процветающего пчеловодческого бизнеса.",
-            "Desc_about3": "Наш солидный 14-летний опыт в пчеловодстве побуждает нас с энтузиазмом представить нашу компанию ApiSudex, специализирующуюся на производстве ульев. Мы уделяем особое внимание обеспечению качества сырья и уделяем пристальное внимание каждому этапу процесса переработки, что составляет основу нашего бизнеса. За эти годы мы создали команду преданных своему делу профессионалов, которые придают большое значение как качеству сырья, так и тщательному процессу обработки.",
-            "Desc_about4": "Каждый клиент является для нас приоритетом. Мы пытаемся точно реагировать на индивидуальные требования, превращая их в индивидуальные решения. Принцип на который мы основываемся является, которым мы руководствуемся в наших усилиях, является «КАЖДЫЙ УЛЕЙ ЯВЛЯЕТСЯ ОСОБЕННЫЙ, ПОТОМУ ЧТО КАЖДАЯ ПЧЕЛА ОСОБЕННА», подчеркивая отсюда уникальное значение каждого элемента в этой экосистеме.",
-            "Btn_about": "Свяжитесь с нами",
-            "why": "Почему стоит выбрать нас",
-            "title_about1": "Опыт и глубокие знания в пчеловодстве",
-            "data_about1": "У нас есть команда специалистов с большим опытом работы в пчеловодстве. Мы можем предоставить индивидуальные консультации и решения специально разработанные, чтобы помочь вам добиться успеха в пчеловодстве.",
-            "title_about2": "Продукция высшего качества",
-            "data_about2": "Мы гордимся тем, что предлагаем продукцию высочайшего качества. Может быть речь идет об ульях, оборудовании для сбора меда и т. д. аксессуары, все наши товары тщательно изготовлены на детали и прочные материалы.",
-            "title_about3": "Разнообразие продукции и инновации",
-            "data_about3": "Мы понимаем, что пчеловодство может различаться в зависимости от региона и страны. индивидуальные потребности пчеловодов. Вот почему мы предлагаем ассортимент широкий ассортимент продукции: от обычных ульев до технологий инновационный для мониторинга ульев и сбора меда.",
-            "title_about4": "Доверительные отношения с клиентом",
-            "data_about4": "Мы стремимся построить прочные и доверительные отношения с Наши клиенты. Мы обеспечиваем прозрачное общение, быстрый ответ на вопросы, и мы заботимся о вашем удовлетворении на каждом этапе нашего сотрудничества.",
-            "Nume": "Имя:",
-            "Placeholder_nume": "Пишите сейчас...",
-            "Email": "Электронная почта:",
-            "Placeholder_email": "Пиши адрес...",
-            "Mesaj": "Сообщение:",
-            "Placeholder_mesaj": "Напиши сообщение...",
-            "Btn_contact": "Отправлять",
-            "Descriere": "Описание:",
-            "Total": "Итого:",
-            "Comanda": "Закажите сейчас на",
-            "NoN": "Товар не найден",
-            "NonP": "К сожалению, товар, который вы ищете, не существует.",
-            "Lei": "Лей"
-        }
+  "data": {
+    "ro": {
+      "Nav1": "Acasă",
+      "Nav2": "Shop",
+      "Nav3": "Despre Noi",
+      "Nav4": "Contacte",
+      "Social": "SOCIAL",
+      "Menu": "MENU",
+      "Contact": "Contact",
+      "Copyright": "© 2023 ApiSudex eCommerce Group, All Rights Reserved",
+      "Slide0": "Un producător de încredere",
+      "Slide1": "pentru inventar apicol",
+      "Categorii": "Categorii",
+      "Desc_about1": "Ca Furnizor de Soluții pentru Apicultură, suntem dedicați creării de soluții personalizate pentru",
+      "Desc_about2": "creșterea și dezvoltarea afacerilor apicole prospere.",
+      "Desc_about3": "Experiența noastră solidă de 14 ani în apicultură ne motivează să vă prezentăm cu pasiune compania noastră, ApiSudex, specializată în producția de stupi. Ne concentrăm pe asigurarea calității materiilor prime și acordăm o atenție riguroasă fiecărui pas al procesului de prelucrare, reprezentând astfel fundamentul activității noastre. Pe parcursul acestor ani, am construit o echipă de profesioniști dedicați, care acordă o importanță deosebită atât calității materiilor prime, cât și procesului meticulos de prelucrare.",
+      "Desc_about4": "Fiecare client reprezintă o prioritate pentru noi. Ne străduim să răspundem cu precizie cerințelor individuale, transformându-le în soluții personalizate. Principiul fundamental care ne ghidează eforturile este 'FIECARE STUP ESTE SPECIAL, PENTRU CĂ FIECARE ALBINĂ ESTE SPECIALĂ', subliniind astfel importanța unică a fiecărui element din acest ecosistem.",
+      "Btn_about": "Contactați-ne",
+      "why": "De ce să ne alegeți",
+      "title_about1": "Experiență și Cunoștințe Profunde în Apicultură",
+      "data_about1": "Avem o echipă de experți cu o vastă experiență în apicultură. Suntem capabili să oferim sfaturi personalizate și soluții adaptate pentru a vă ajuta să atingeți succesul în apicultură.",
+      "title_about2": "Produse de Calitate Superioară",
+      "data_about2": "Suntem mândri să oferim produse de cea mai înaltă calitate. Fie că este vorba de stupi, echipamente de colectare a mierii sau alte accesorii, toate articolele noastre sunt fabricate cu atenție la detalii și din materiale durabile.",
+      "title_about3": "Varietatea și Inovarea Produselor",
+      "data_about3": "Înțelegem că apicultura poate varia în funcție de regiune și de nevoile individuale ale apicultorilor. De aceea, oferim o gamă largă de produse, de la stupi convenționali la tehnologii inovatoare pentru monitorizarea stupilor și colectarea mierii.",
+      "title_about4": "Relație de Încredere cu Clientul",
+      "data_about4": "Ne străduim să construim relații solide și de încredere cu clienții noștri. Asigurăm comunicare transparentă, răspuns rapid la întrebări și ne preocupăm de satisfacția dumneavoastră în fiecare etapă a colaborării noastre.",
+      "Nume": "Nume",
+      "Email": "Email",
+      "Mesaj": "Mesaj",
+      "Placeholder_mesaj": "Scrie un mesaj...",
+      "Btn_contact": "Trimite",
+      "Descriere": "Descriere",
+      "NoN": "Produsul nu a fost găsit",
+      "NonP": "Ne pare rău, produsul pe care îl căutați nu există.",
+      "Lei": "Lei",
+      "Hero_title": "Stupi și inventar apicol, produși în Moldova",
+      "Hero_text": "Producem stupi, rame și accesorii în Comrat, cu 14 ani de experiență în apicultură.",
+      "Hero_cta": "Vezi produsele",
+      "Popular": "Produsele noastre populare",
+      "All": "Toate produsele",
+      "All_short": "Toate",
+      "Filter": "Filtrează după categorie",
+      "From": "de la",
+      "Parts_from": "Componente de la",
+      "On_request": "Preț la cerere",
+      "Price": "Preț",
+      "Old_price": "Preț vechi",
+      "Step_part": "Alege componenta",
+      "Step_variant": "Alege varianta",
+      "Step_material": "Alege materialul",
+      "Step_height": "Alege înălțimea",
+      "Step_type": "Alege tipul",
+      "Part_note": "Prețul este pentru componenta aleasă, nu pentru stupul complet.",
+      "Photo_note": "Fotografie orientativă: varianta aleasă poate arăta diferit.",
+      "Photo": "Fotografia",
+      "Call": "Sună și comandă",
+      "Call_short": "Sună",
+      "Order_help": "Comenzile se preiau prin telefon, WhatsApp sau Viber.",
+      "Wa_hello": "Bună ziua! Aș dori să comand:",
+      "Menu_open": "Deschide meniul",
+      "Menu_close": "Închide meniul",
+      "Language": "Limba",
+      "Skip": "Sari la conținut",
+      "Map": "Harta: ApiSudex, Comrat",
+      "Err_summary": "Verificați câmpurile de mai jos:",
+      "Err_name": "Introduceți numele.",
+      "Err_email": "Introduceți o adresă de email validă, de exemplu nume@exemplu.md.",
+      "Err_message": "Scrieți un mesaj.",
+      "Sending": "Se trimite…",
+      "Sent": "Mesajul a fost trimis. Vă mulțumim!",
+      "Send_fail": "Mesajul nu a putut fi trimis. Încercați din nou sau sunați-ne la"
     },
-    "products": [
-        {
-            "id": 1,
-            "categoryId": 1,
-            "image": "/images/stup_10_rame.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/stup_10_rame.png",
-                    "name": "Stupi Verticali de 10 Rame",
-                    "btn1": {
-                        "image": "/images/stup_10_rame_capac_10_rame_pr.png",
-                        "image1": "/images/stup_10_rame_inel_capac_inferior_3.png",
-                        "name": "Capac 10 rame",
-                        "opt1": "Zinc, Termo-Izolat",
-                        "opt2": "Termo-Aluminium",
-                        "opt3": "Aluminiu",
-                        "pret1": "290 Lei",
-                        "pret2": "190 Lei",
-                        "pret3": "150 Lei",
-                        "descriere": "Capac pentru stup cu 10 rame, disponibil în variantele: zinc termo-izolat, termo-aluminium și aluminiu simplu"
-                    },
-                    "btn2": {
-                        "name": "Inel",
-                        "descriere": "Inel Chinga pentru stup cu 10 rame",
-                        "button1": {
-                            "image": "/images/stup_10_rame_inel_chinga_pr.png",
-                            "image1": "/images/stup_10_rame_inel_capac_inferior_5.png",
-                            "name": "Chinga",
-                            "pret1": "150 Lei",
-                            "descriere": "Inel Chinga pentru stup cu 10 rame"
-                        },
-                        "button2": {
-                            "name": "Capac inferior (inel)",
-                            "pret1": "100 Lei",
-                            "descriere": "Capac inferior (inel) pentru stup cu 10 rame, potrivit pentru capacul inferior"
-                        }
-                    },
-                    "btn3": {
-                        "name": "Corp",
-                        "descriere": "Corp pentru stup cu 10 rame, având înălțimea de 145mm",
-                        "button1": {
-                            "image": "/images/stup_10_rame_corp145_1.png",
-                            "image1": "/images/stup_10_rame_corp145_2.png",
-                            "name": "145mm",
-                            "pret1": "264 Lei",
-                            "reducere": "240 Lei",
-                            "descriere": "Corp pentru stup cu 10 rame, având înălțimea de 145mm"
-                        },
-                        "button2": {
-                            "name": "230mm",
-                            "pret1": "374 Lei",
-                            "reducere": "340 Lei",
-                            "descriere": "Corp pentru stup cu 10 rame, având înălțimea de 230mm"
-                        },
-                        "button3": {
-                            "name": "300mm",
-                            "pret1": "484 Lei",
-                            "reducere": "440 Lei",
-                            "descriere": "Corp pentru stup cu 10 rame, având înălțimea de 300mm"
-                        }
-                    },
-                    "btn4": {
-                        "image": "/images/stup_10_rame_fund_lemn_pr.png",
-                        "image1": "/images/stup_10_rame_fund_lemn_2.png",
-                        "name": "Fund",
-                        "opt1": "Plasă Inox",
-                        "opt2": "Plasă Zinc",
-                        "opt3": "Lemn Total",
-                        "pret1": "290 Lei",
-                        "pret2": "290 Lei",
-                        "pret3": "180 Lei",
-                        "descriere": "Fund pentru stup cu 10 rame, disponibil în variantele: plasă inox, plasă zinc și lemn total."
-                    }
-                },
-                "ru": {
-                    "image": "/images/stup_10_rame.png",
-                    "name": "Вертикальные ульи на 10 рамок",
-                    "btn1": {
-                        "image": "/images/stup_10_rame.png",
-                        "name": "Крышка 10 рамок",
-                        "opt1": "Цинк, с теплоизоляцией",
-                        "opt2": "Термоалюминий",
-                        "opt3": "Алюминий",
-                        "pret1": "290 Лей",
-                        "pret2": "190 Лей",
-                        "pret3": "150 Лей",
-                        "descriere": "Крышка улья с 10 рамками, доступна из: термоизолированного цинка, термоалюминий и обычный алюминий"
-                    },
-                    "btn2": {
-                        "name": "Кольцо",
-                        "descriere": "Кольцо Наращивание на 10 рамок",
-                        "button1": {
-                            "image": "/images/stup_10_rame_inel_chinga_pr.png",
-                            "image1": "/images/stup_10_rame_inel_capac_inferior_5.png",
-                            "name": "Кольцо Наращивание",
-                            "pret1": "150 Лей",
-                            "descriere": "Кольцо Наращивание на 10 рамок"
-                        },
-                        "button2": {
-                            "name": "Подкрышник (кольцо)",
-                            "pret1": "100 Лей",
-                            "descriere": "Кольцо на 10 рамок"
-                        }
-                    },
-                    "btn3": {
-                        "name": "Корпус 10 рам",
-                        "descriere": "Корпус улья на 10 рамок, высотой 145мм",
-                        "button1": {
-                            "image": "/images/stup_10_rame_corp145_1.png",
-                            "image1": "/images/stup_10_rame_corp145_2.png",
-                            "name": "145мм",
-                            "pret1": "264 Лей",
-                            "reducere": "240 Лей",
-                            "descriere": "Корпус улья на 10 рамок, высотой 145мм"
-                        },
-                        "button2": {
-                            "name": "230мм",
-                            "pret1": "374 Лей",
-                            "reducere": "340 Лей",
-                            "descriere": "Корпус улья на 10 рамок высотой 230мм"
-                        },
-                        "button3": {
-                            "name": "300мм",
-                            "pret1": "484 Лей",
-                            "reducere": "440 Лей",
-                            "descriere": "Корпус улья на 12 рамок, высотой 300мм"
-                        }
-                    },
-                    "btn4": {
-                        "image": "/images/stup_10_rame_fund_lemn_pr.png",
-                        "image1": "/images/stup_10_rame_fund_lemn_2.png",
-                        "name": "Нижние 10 рамок",
-                        "opt1": "Сетка нержавеющей стали",
-                        "opt2": "Цинковая сетка",
-                        "opt3": "Всего древесины",
-                        "pret1": "290 Лей",
-                        "pret2": "290 Лей",
-                        "pret3": "180 Лей",
-                        "descriere": "Днo на 10 рамок "
-                    }
-                }
-            }
-        },
-        {
-            "id": 2,
-            "categoryId": 1,
-            "image": "/images/stup_12.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/stup_12.png",
-                    "name": "Stupi Verticali de 12 Rame",
-                    "btn1": {
-                        "image": "/images/stup_12_rame_capac_1.png",
-                        "image1": "/images/stup_12_rame_capac_pr.png",
-                        "name": "Capac 12 Rame",
-                        "opt1": "Zinc, Termo-Izolat",
-                        "opt2": "Termo-Aluminium",
-                        "opt3": "Aluminiu",
-                        "pret1": "320 Lei",
-                        "pret2": "210 Lei",
-                        "pret3": "165 Lei",
-                        "descriere": "Capac pentru stup cu 12 rame, disponibil în variantele: zinc termo-izolat, termo-aluminium și aluminiu simplu"
-                    },
-                    "btn2": {
-                        "image": "/images/stup_10_rame_inel_chinga_pr.png",
-                        "image1": "/images/stup_10_rame_inel_chinga_1.png",
-                        "name": "Inel 12 Rame",
-                        "pret1": "110 Lei",
-                        "descriere": "Inel pentru stup cu 12 rame"
-                    },
-                    "btn3": {
-                        "name": "Corp 12 Rame",
-                        "descriere": "Corp pentru stup cu 12 rame, având înălțimea de 145mm",
-                        "button1": {
-                            "image": "/images/stup_12_rame_corp_145_pr.png",
-                            "image1": "/images/stup_12_rame_corp_145_2.png",
-                            "name": "145mm",
-                            "pret1": "291.5 Lei",
-                            "reducere": "265 Lei",
-                            "descriere": "Corp pentru stup cu 12 rame, având înălțimea de 145mm"
-                        },
-                        "button2": {
-                            "image": "/images/stup_12_rame_corp_230_pr.png",
-                            "image1": "/images/stup_12_rame_corp_230_1.png",
-                            "name": "230mm",
-                            "pret1": "412.5 Lei",
-                            "reducere": "375 Lei",
-                            "descriere": "Corp pentru stup cu 12 rame, având înălțimea de 230mm"
-                        },
-                        "button3": {
-                            "image": "/images/stup_12_rame_corp_300_pr.png",
-                            "image1": "/images/stup_12_rame_corp_300_1.png",
-                            "name": "300mm",
-                            "pret1": "533.5 Lei",
-                            "reducere": "485 Lei",
-                            "descriere": "Corp pentru stup cu 12 rame, având înălțimea de 300mm"
-                        }
-                    },
-                    "btn4": {
-                        "image": "/images/stup_12_rame_fund_plasa_pr.png",
-                        "image1": "/images/stup_12_rame_fund_plasa_2.png",
-                        "name": "Fund 12 Rame",
-                        "opt1": "Plasă Inox",
-                        "opt2": "Plasă Zinc",
-                        "opt3": "Lemn Total",
-                        "pret1": "320 Lei",
-                        "pret2": "210 Lei",
-                        "pret3": "200 Lei",
-                        "descriere": "Fund pentru stup cu 12 rame, disponibil în variantele: plasă inox, plasă zinc și lemn total"
-                    }
-                },
-                "ru": {
-                    "image": "/images/stup_12.png",
-                    "name": "Вертикальные ульи на 12 рамок ",
-                    "btn1": {
-                        "image": "/images/stup_12_rame_capac_pr.png",
-                        "image1": "/images/stup_12_rame_capac_1.png",
-                        "name": "Kрышка на 12 рамок",
-                        "opt1": "Цинк, с теплоизоляцией",
-                        "opt2": "Термоалюминий",
-                        "opt3": "Алюминий",
-                        "pret1": "320 Лей",
-                        "pret2": "210 Лей",
-                        "pret3": "165 Лей",
-                        "descriere": "Крышка улья с 12 рамками, доступна из: термоизолированного цинка, термоалюминий и обычный алюминий"
-                    },
-                    "btn2": {
-                        "image": "/images/stup_10_rame_inel_chinga_pr.png",
-                        "image1": "/images/stup_10_rame_inel_chinga_1.png",
-                        "name": "Кольцо 12 Рамок",
-                        "pret1": "110 Лей",
-                        "descriere": "Кольцо на 12 рамок"
-                    },
-                    "btn3": {
-                        "name": "Корпус 12 рам",
-                        "descriere": "Корпус улья на 12 рамок, высотой 145мм",
-                        "button1": {
-                            "image": "/images/stup_12_rame_corp_145_pr.png",
-                            "image1": "/images/stup_12_rame_corp_145_2.png",
-                            "name": "145мм",
-                            "pret1": "291.5 Лей",
-                            "reducere": "265 Лей",
-                            "descriere": "Корпус улья на 12 рамок, высотой 145мм"
-                        },
-                        "button2": {
-                            "image": "/images/stup_12_rame_corp_230_pr.png",
-                            "image1": "/images/stup_12_rame_corp_230_1.png",
-                            "name": "230мм",
-                            "pret1": "412.5 Лей",
-                            "reducere": "375 Лей",
-                            "descriere": "Корпус улья на 12 рамок высотой 230мм."
-                        },
-                        "button3": {
-                            "image": "/images/stup_12_rame_corp_300_pr.png",
-                            "image1": "/images/stup_12_rame_corp_300_1.png",
-                            "name": "300мм",
-                            "pret1": "533.5 Лей",
-                            "reducere": "485 Лей",
-                            "descriere": "Корпус улья на 12 рамок, высотой 300мм"
-                        }
-                    },
-                    "btn4": {
-                        "image": "/images/stup_12_rame_fund_plasa_pr.png",
-                        "image1": "/images/stup_12_rame_fund_plasa_2.png",
-                        "name": "Нижние 12 кадров",
-                        "opt1": "Сетка нержавеющей стали",
-                        "opt2": "Цинковая сетка",
-                        "opt3": "Всего древесины",
-                        "pret1": "320 Лей",
-                        "pret2": "210 Лей",
-                        "pret3": "200 Лей",
-                        "descriere": "Днo на 12 рамок "
-                    }
-                }
-            }
-        },
-        {
-            "id": 3,
-            "categoryId": 1,
-            "image": "/images/stup_orizontal.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/stup_orizontal.png",
-                    "name": "Stup Orizontal 22 Rame",
-                    "pret1": "1200 Lei",
-                    "descriere": "Un stup orizontal conceput pentru a găzdui 22 de rame, oferind un spațiu generos pentru dezvoltarea coloniei de albine"
-                },
-                "ru": {
-                    "image": "/images/stup_orizontal.png",
-                    "name": "Лежак на 22 рамки",
-                    "pret1": "1200 Лей",
-                    "descriere": "Горизонтальный улей, рассчитанный на 22 рамки, обеспечивает достаточно места для развития пчелиной семьи"
-                }
-            }
-        },
-        {
-            "id": 4,
-            "categoryId": 1,
-            "image": "/images/nucleu.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/nucleu.png",
-                    "pret1": "650/750 Lei",
-                    "name": "Nucleu de 6 Rame",
-                    "btn1": {
-                        "pret1": "NaN",
-                        "image": "/images/nucleu_de_6_rame_capac_1.png",
-                        "image1": "/images/nucleu_de_6_rame_capac_inferior_pr.png",
-                        "name": "Capac 6 Rame",
-                        "descriere": "Capac pentru nucleu cu 6 rame"
-                    },
-                    "btn2": {
-                        "pret1": "NaN",
-                        "name": "Corp 6 Rame",
-                        "descriere": "Corp pentru nucleu cu 6 rame, având înălțimea de 230mm",
-                        "image": "/images/nucleu_de_6_rame_corp_230_1.png",
-                        "image1": "/images/nucleu_de_6_rame_corp_230_pr.png"
-                    },
-                    "btn3": {
-                        "pret1": "NaN",
-                        "image": "/images/nucleu_de_6_rame_fund_1.png",
-                        "image1": "/images/nucleu_de_6_rame_fund_pr.png",
-                        "name": "Fund 6 Rame",
-                        "descriere": "Fund pentru nucleu cu 6 rame"
-                    },
-                    "btn4": {
-                        "pret1": "NaN",
-                        "name": "Inel Chinga",
-                        "descriere": "Inel Chinga pentru Nucleu cu 6 rame",
-                        "image": "/images/nucleu_inel_pr.png",
-                        "image1": "/images/nucleu_inel_1.png"
-                    }
-                },
-                "ru": {
-                    "image": "/images/nucleu.png",
-                    "name": "Нуклеус из 6 Рамок",
-                    "pret1": "650/750 Лей",
-                    "btn1": {
-                        "pret1": "NaN",
-                        "image": "/images/nucleu_de_6_rame_capac_1.png",
-                        "image1": "/images/nucleu_de_6_rame_capac_inferior_pr.png",
-                        "name": "Kрышка",
-                        "descriere": "Kрышка для Нуклеуса из 6 рамок"
-                    },
-                    "btn2": {
-                        "pret1": "NaN",
-                        "name": "Корпус из 6 Рамок",
-                        "descriere": "Корпус для Нуклеуса из 6 рамок, высотой 230мм",
-                        "image": "/images/nucleu_de_6_rame_corp_230_1.png",
-                        "image1": "/images/nucleu_de_6_rame_corp_230_pr.png"
-                    },
-                    "btn3": {
-                        "pret1": "NaN",
-                        "image": "/images/nucleu_de_6_rame_fund_1.png",
-                        "image1": "/images/nucleu_de_6_rame_fund_pr.png",
-                        "name": "Дно из 6 Рамок",
-                        "descriere": "Дно для Нуклеуса из 6 рамок"
-                    },
-                    "btn4": {
-                        "pret1": "NaN",
-                        "name": "Кольцо Наращивание",
-                        "descriere": "Кольцо Наращивание для Нуклеуса из 6 рамок",
-                        "image": "/images/nucleu_inel_pr.png",
-                        "image1": "/images/nucleu_inel_1.png"
-                    }
-                }
-            }
-        },
-        {
-            "id": 5,
-            "categoryId": 2,
-            "image": "/images/caldare_32l.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/caldare_32l.png",
-                    "name": "Căldare 32L",
-                    "pret1": "89 Lei",
-                    "descriere": "Căldare de 32 de litri"
-                },
-                "ru": {
-                    "image": "/images/cldare_32l.png",
-                    "name": "Ведро 32Л",
-                    "pret1": "89 Лей",
-                    "descriere": "Ведро 32 литра"
-                }
-            }
-        },
-        {
-            "id": 6,
-            "categoryId": 2,
-            "image": "/images/Sirop_Invertit-Dulcofruct.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/Sirop_Invertit-Dulcofruct.png",
-                    "name": "Sirop Invertit-Dulcofruct",
-                    "pret1": "23 Lei/KG",
-                    "descriere": "Sirop invertit pentru mierea albinelor. 23 lei per kg de la 1 vrac"
-                },
-                "ru": {
-                    "image": "/images/Sirop_Invertit-Dulcofruct.png",
-                    "name": "Инвертированный сироп Дулко-фрукт",
-                    "pret1": "23 Лей/КГ",
-                    "descriere": "Инвертный сироп для медоносных пчел. 23 лея за кг с 1 куба"
-                }
-            }
-        },
-        {
-            "id": 7,
-            "categoryId": 2,
-            "image": "/images/fagure.png",
-            "translations": {
-                "ro": {
-                    "image": "/images/fagure.png",
-                    "name": "Fagure natural",
-                    "pret1": "200 Lei",
-                    "descriere": "Fagure pentru rame"
-                },
-                "ru": {
-                    "image": "/images/fagure.png",
-                    "name": "Натуральные соты",
-                    "pret1": "200 Лей",
-                    "descriere": "Соты для рамок"
-                }
-            }
-        },
-        {
-            "id": 8,
-            "categoryId": 3,
-            "image": "/images/rama_300_pr.png",
-            "translations": {
-                "ro": {
-                    "name": "Ramă 300mm",
-                    "btn1": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Asamblată din Tei",
-                        "pret1": "17 Lei",
-                        "descriere": "Ramă asamblată din lemn de tei, înălțime: 300mm"
-                    },
-                    "btn2": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Asamblată din Pin",
-                        "pret1": "16 Lei",
-                        "descriere": "Ramă asamblată din lemn de pin, înălțime: 300mm"
-                    },
-                    "btn3": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Dezasamblată din Tei",
-                        "pret1": "10 Lei",
-                        "descriere": "Ramă dezasamblată din lemn de tei, înălțime: 300mm"
-                    },
-                    "btn4": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Dezasamblată din Pin",
-                        "pret1": "8.5 Lei",
-                        "descriere": "Ramă dezasamblată din lemn de pin, înălțime: 300mm"
-                    }
-                },
-                "ru": {
-                    "name": "Рама 300мм",
-                    "btn1": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Собран из липы",
-                        "pret1": "17 Лей",
-                        "descriere": "Рамы из липы в сборе, высота: 300мм"
-                    },
-                    "btn2": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Собран из сосны",
-                        "pret1": "16 Лей",
-                        "descriere": "Собранныйе рамы из соснового дерева, высота: 300 мм"
-                    },
-                    "btn3": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Разобранный из липы",
-                        "pret1": "10 Лей",
-                        "descriere": "Липовыйая рама в разобранном виде, высота: 300мм"
-                    },
-                    "btn4": {
-                        "image": "/images/rama_300_pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Разобранный из сосны",
-                        "pret1": "8.5 Лей",
-                        "descriere": "Рама из соснового дерева в разобранном виде, высота: 300 мм"
-                    }
-                }
-            }
-        },
-        {
-            "id": 9,
-            "categoryId": 3,
-            "image": "/images/rama_300_pr.png",
-            "translations": {
-                "ro": {
-                    "name": "Ramă 230mm",
-                    "btn1": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Asamblată din Tei",
-                        "pret1": "16 Lei",
-                        "descriere": "Ramă asamblată din lemn de tei, înălțime: 230mm"
-                    },
-                    "btn2": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Asamblată din Pin",
-                        "pret1": "15 Lei",
-                        "descriere": "Ramă asamblată din lemn de pin, înălțime: 230mm"
-                    },
-                    "btn3": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Dezasamblată din Tei",
-                        "pret1": "9 Lei",
-                        "descriere": "Ramă dezasamblată din lemn de tei, înălțime: 230mm"
-                    },
-                    "btn4": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Dezasamblată din Pin",
-                        "pret1": "8 Lei",
-                        "descriere": "Ramă dezasamblată din lemn de pin, înălțime: 230mm"
-                    }
-                },
-                "ru": {
-                    "name": "Рама 230мм",
-                    "btn1": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Собран из липы",
-                        "pret1": "16 Лей",
-                        "descriere": "Рамы из липы в сборе, высота: 230мм"
-                    },
-                    "btn2": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Собран из сосны",
-                        "pret1": "15 Лей",
-                        "descriere": "Собранныйе рамы из соснового дерева, высота: 230 мм"
-                    },
-                    "btn3": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Разобранный из липы",
-                        "pret1": "9 Лей",
-                        "descriere": "Липовая рама в разобранном виде, высота: 230мм"
-                    },
-                    "btn4": {
-                        "image": "/images/rama_230pr.png",
-                        "image1": "/images/rama_300_2.png",
-                        "name": "Разобранный из сосны",
-                        "pret1": "8 Лей",
-                        "descriere": "Рама из соснового дерева в разобранном виде, высота: 230 мм"
-                    }
-                }
-            }
-        },
-        {
-            "id": 10,
-            "categoryId": 3,
-            "image": "/images/rama_145pr.png",
-            "translations": {
-                "ro": {
-                    "name": "Ramă 145mm",
-                    "btn1": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Asamblată din Tei",
-                        "pret1": "11.5 Lei",
-                        "descriere": "Ramă asamblată din lemn de tei, înălțime: 145mm"
-                    },
-                    "btn2": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Asamblată din Pin",
-                        "pret1": "11 Lei",
-                        "descriere": "Ramă asamblată din lemn de pin, înălțime: 145mm"
-                    },
-                    "btn3": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Dezasamblată din Tei",
-                        "pret1": "8 Lei",
-                        "descriere": "Ramă dezasamblată din lemn de tei, înălțime: 145mm"
-                    },
-                    "btn4": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Dezasamblată din Pin",
-                        "pret1": "7 Lei",
-                        "descriere": "Ramă dezasamblată din lemn de pin, înălțime: 145mm"
-                    }
-                },
-                "ru": {
-                    "name": "Рама 145мм",
-                    "btn1": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Собран из липы",
-                        "pret1": "11.5 Лей",
-                        "descriere": "Рамы из липы в сборе, высота: 145мм"
-                    },
-                    "btn2": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Собран из сосны",
-                        "pret1": "11 Лей",
-                        "descriere": "Собранныйе рамы из соснового дерева, высота: 145 мм"
-                    },
-                    "btn3": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Разобранный из липы",
-                        "pret1": "8 Лей",
-                        "descriere": "Липовая рама в разобранном виде, высота: 145мм"
-                    },
-                    "btn4": {
-                        "image": "/images/rama_145pr.png",
-                        "image1": "/images/rama_145_2.png",
-                        "name": "Разобранный из сосны",
-                        "pret1": "7 Лей",
-                        "descriere": "Рама из соснового дерева в разобранном виде, высота: 145 мм"
-                    }
-                }
-            }
-        }
-    ]
+    "ru": {
+      "Nav1": "Главная",
+      "Nav2": "Магазин",
+      "Nav3": "О нас",
+      "Nav4": "Контакты",
+      "Social": "Соцсети",
+      "Menu": "Меню",
+      "Contact": "Контакты",
+      "Copyright": "© 2023 ApiSudex eCommerce Group. Все права защищены",
+      "Slide0": "Надежный производитель",
+      "Slide1": "пчеловодного инвентаря",
+      "Categorii": "Категории",
+      "Desc_about1": "Мы создаём индивидуальные решения для пчеловодов,",
+      "Desc_about2": "чтобы их хозяйства росли и процветали.",
+      "Desc_about3": "За нами 14 лет опыта в пчеловодстве, и мы рады представить нашу компанию ApiSudex, которая специализируется на производстве ульев. Мы следим за качеством сырья и внимательно относимся к каждому этапу обработки: это основа нашей работы. За эти годы мы собрали команду преданных делу профессионалов, для которых одинаково важны и качество материалов, и тщательность изготовления.",
+      "Desc_about4": "Каждый клиент для нас в приоритете. Мы стараемся точно учитывать индивидуальные требования и находить подходящее решение. Наш главный принцип: «КАЖДЫЙ УЛЕЙ ОСОБЕННЫЙ, ПОТОМУ ЧТО КАЖДАЯ ПЧЕЛА ОСОБЕННАЯ». Он напоминает о ценности каждого элемента этой экосистемы.",
+      "Btn_about": "Свяжитесь с нами",
+      "why": "Почему выбирают нас",
+      "title_about1": "Опыт и глубокие знания в пчеловодстве",
+      "data_about1": "У нас команда специалистов с большим опытом в пчеловодстве. Мы даём индивидуальные консультации и предлагаем решения, которые помогут вам добиться успеха.",
+      "title_about2": "Продукция высокого качества",
+      "data_about2": "Мы гордимся тем, что предлагаем продукцию высочайшего качества. Ульи, оборудование для сбора мёда и другие аксессуары изготовлены с вниманием к деталям и из прочных материалов.",
+      "title_about3": "Разнообразие и инновации",
+      "data_about3": "Мы понимаем, что пчеловодство зависит от региона и потребностей каждого пчеловода. Поэтому мы предлагаем широкий ассортимент: от традиционных ульев до инновационных технологий для наблюдения за ульями и сбора мёда.",
+      "title_about4": "Доверительные отношения с клиентами",
+      "data_about4": "Мы стремимся строить прочные и доверительные отношения с клиентами. Мы открыто общаемся, быстро отвечаем на вопросы и заботимся о том, чтобы вы были довольны на каждом этапе сотрудничества.",
+      "Nume": "Имя",
+      "Email": "Электронная почта",
+      "Mesaj": "Сообщение",
+      "Placeholder_mesaj": "Напишите сообщение...",
+      "Btn_contact": "Отправить",
+      "Descriere": "Описание",
+      "NoN": "Товар не найден",
+      "NonP": "К сожалению, товар, который вы ищете, не существует.",
+      "Lei": "Лей",
+      "Hero_title": "Ульи и инвентарь для пчеловодов, сделанные в Молдове",
+      "Hero_text": "Производим ульи, рамки и аксессуары в Комрате. 14 лет опыта в пчеловодстве.",
+      "Hero_cta": "Смотреть продукцию",
+      "Popular": "Наши популярные продукты",
+      "All": "Все продукты",
+      "All_short": "Все",
+      "Filter": "Фильтр по категориям",
+      "From": "от",
+      "Parts_from": "Компоненты от",
+      "On_request": "Цена по запросу",
+      "Price": "Цена",
+      "Old_price": "Старая цена",
+      "Step_part": "Выберите компонент",
+      "Step_variant": "Выберите вариант",
+      "Step_material": "Выберите материал",
+      "Step_height": "Выберите высоту",
+      "Step_type": "Выберите тип",
+      "Part_note": "Цена указана за выбранный компонент, а не за улей в сборе.",
+      "Photo_note": "Фото для примера: выбранный вариант может отличаться.",
+      "Photo": "Фото",
+      "Call": "Позвонить и заказать",
+      "Call_short": "Позвонить",
+      "Order_help": "Заказы принимаются по телефону, в WhatsApp или Viber.",
+      "Wa_hello": "Здравствуйте! Хочу заказать:",
+      "Menu_open": "Открыть меню",
+      "Menu_close": "Закрыть меню",
+      "Language": "Язык",
+      "Skip": "Перейти к содержанию",
+      "Map": "Карта: ApiSudex, Комрат",
+      "Err_summary": "Проверьте поля ниже:",
+      "Err_name": "Введите имя.",
+      "Err_email": "Введите корректный адрес, например name@example.md.",
+      "Err_message": "Напишите сообщение.",
+      "Sending": "Отправляется…",
+      "Sent": "Сообщение отправлено. Спасибо!",
+      "Send_fail": "Не удалось отправить сообщение. Попробуйте ещё раз или позвоните нам:"
+    }
+  }
 }

@@ -1,7 +1,5 @@
 /** @type {import('tailwindcss').Config} */
 
-const defaultTheme = require('tailwindcss/defaultTheme')
-
 module.exports = {
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
@@ -11,13 +9,18 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        'nunito': ['Nunito', "sans-serif"],
-        'volkron': ['Vollkorn', "serif"]
+        'nunito': ['var(--font-nunito)', "sans-serif"],
+        'volkron': ['var(--font-vollkorn)', "serif"]
       },
       colors: {
-        'yello': '#ffbb00',
         'dark_purple': "#2B2C3D",
-        'indigo': "#5A5B86"
+        'muted': "#565869",
+        'honey': {
+          light: '#FFF6DC',
+          line: '#F0DDAA',
+          DEFAULT: '#F5B301',
+          dark: '#E09F00',
+        },
       }
     },
   },
